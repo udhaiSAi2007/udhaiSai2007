@@ -72,37 +72,19 @@
 
 ## 🚀 My Projects
 
-<div align="center">
+Here are some of my projects and learning repositories. The links below point directly to repositories that exist in my GitHub account.
 
-<a href="https://github.com/udhaiSAi2007/Hospital-Patient-Management-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=udhaiSAi2007&repo=Hospital-Patient-Management-System&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=007BFF"/>
-</a>
+| Project | Description | Tech |
+|---|---|---|
+| [🔗 LinkPeek](https://github.com/udhaiSAi2007/LinkPeek) | Cybersecurity web app for safe URL previews and basic phishing-indicator analysis. | Python, Flask |
+| [🏥 Hospital Patient Management System](https://github.com/udhaiSAi2007/Hospital-Patient-Management-System) | Desktop application for managing patients, doctors, appointments, medical records and billing. | Python, Tkinter, SQLite |
+| [🎓 Student Result Management](https://github.com/udhaiSAi2007/student_result_management) | Student result management website. | Web technologies |
+| [🛡️ Cyber Safety Checker](https://github.com/udhaiSAi2007/Cyber-Safety-Checker) | Website focused on cybersecurity awareness. | Web technologies |
+| [🧠 Deep Learning Workshop](https://github.com/udhaiSAi2007/DL_Workshop) | Workshop notebooks covering deep-learning fundamentals, image classification, model evaluation and deployment. | Python, Jupyter, Streamlit |
+| [✅ Todo App](https://github.com/udhaiSAi2007/todo) | Task management app built with Next.js. | TypeScript, Next.js |
+| [💻 Python Programs](https://github.com/udhaiSAi2007/Python_Program) | Python practice programs and learning exercises. | Python |
 
-<a href="https://github.com/udhaiSAi2007/result--system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=udhaiSAi2007&repo=result--system&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=007BFF"/>
-</a>
-
-<a href="https://github.com/udhaiSAi2007/todo">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=udhaiSAi2007&repo=todo&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=007BFF"/>
-</a>
-
-<a href="https://github.com/udhaiSAi2007/stackblitz-starters-c5symllk8">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=udhaiSAi2007&repo=stackblitz-starters-c5symllk8&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=007BFF"/>
-</a>
-
-<a href="https://github.com/udhaiSAi2007/DL_Workshop">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=udhaiSAi2007&repo=DL_Workshop&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=007BFF"/>
-</a>
-
-<a href="https://github.com/udhaiSAi2007/todos-f">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=udhaiSAi2007&repo=todos-f&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=007BFF"/>
-</a>
-
-<a href="https://github.com/udhaiSAi2007/udhaiSai2007">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=udhaiSAi2007&repo=udhaiSai2007&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=007BFF"/>
-</a>
-
-</div>
+> **Note:** Repository descriptions and technologies are based on the available README files. Open each repository for its source code, setup instructions and latest updates.
 
 ---
 
