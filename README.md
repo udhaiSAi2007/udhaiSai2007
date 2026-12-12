@@ -122,32 +122,17 @@ Here are some of my projects and learning repositories. The links below point di
 
 <div align="center">
 
-<a href="https://github.com/udhaiSAi2007">
-<img src="https://img.shields.io/badge/GitHub-Follow-007BFF?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/udhaiSAi2007" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-00BFFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/udhai-sai-5a30b92a6/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
-<a href="https://www.instagram.com/YOUR_INSTAGRAM/">
-<img src="https://img.shields.io/badge/Instagram-Follow-007BFF?style=for-the-badge&logo=instagram&logoColor=white"/>
+<a href="https://www.instagram.com/udhai.sai/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
-
-<a href="https://x.com/YOUR_X_USERNAME">
-<img src="https://img.shields.io/badge/X-Follow-00BFFF?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-<a href="https://www.tiktok.com/@YOUR_TIKTOK">
-<img src="https://img.shields.io/badge/TikTok-Follow-007BFF?style=for-the-badge&logo=tiktok&logoColor=white"/>
-</a>
-
-<a href="https://www.youtube.com/@YOUR_YOUTUBE">
-<img src="https://img.shields.io/badge/YouTube-Subscribe-00BFFF?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact-007BFF?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:udhaisai.m2007@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
