@@ -77,6 +77,7 @@ Here are some of my projects and learning repositories. The links below point di
 | Project | Description | Tech |
 |---|---|---|
 | [🔗 LinkPeek](https://github.com/udhaiSAi2007/LinkPeek) | Cybersecurity web app for safe URL previews and basic phishing-indicator analysis. | Python, Flask |
+| [🛡️ CyberShield X](https://github.com/udhaiSAi2007/cybershield-x) | Defensive, demo-ready security operations platform with URL intelligence, file triage, password audit, network-flow analysis, threat intelligence, risk scoring, incidents, and live updates. | React, Express, Node.js, Python, Flask, WebSockets |
 | [🏥 Hospital Patient Management System](https://github.com/udhaiSAi2007/Hospital-Patient-Management-System) | Desktop application for managing patients, doctors, appointments, medical records and billing. | Python, Tkinter, SQLite |
 | [🎓 Student Result Management](https://github.com/udhaiSAi2007/student_result_management) | Student result management website. | Web technologies |
 | [🛡️ Cyber Safety Checker](https://github.com/udhaiSAi2007/Cyber-Safety-Checker) | Website focused on cybersecurity awareness. | Web technologies |
