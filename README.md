@@ -84,6 +84,7 @@ Here are some of my projects and learning repositories. The links below point di
 | [🧠 Deep Learning Workshop](https://github.com/udhaiSAi2007/DL_Workshop) | Workshop notebooks covering deep-learning fundamentals, image classification, model evaluation and deployment. | Python, Jupyter, Streamlit |
 | [✅ Todo App](https://github.com/udhaiSAi2007/todo) | Task management app built with Next.js. | TypeScript, Next.js |
 | [💻 Python Programs](https://github.com/udhaiSAi2007/Python_Program) | Python practice programs and learning exercises. | Python |
+| [🤖 OpenUltron Local Voice Assistant](https://github.com/udhaiSAi2007/OpenUltron-Local-Voice-Assistant) | Local-only voice assistant with loopback server and faster Ollama response routing. | Python, Ollama |
 
 > **Note:** Repository descriptions and technologies are based on the available README files. Open each repository for its source code, setup instructions and latest updates.
 
